@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Allen Huang — undergraduate student in Mathematics at Sun Yat-sen University. Research, lecture notes and software.">
+<title>Allen Huang</title>
+<style>
+:root{color-scheme:light;--ink:#23262b;--muted:#626873;--link:#24578c;--line:#e5e8ec;--bg:#fff;--soft:#f6f8fa;--max:920px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration:underline;color:#173f68}a:focus-visible,button:focus-visible{outline:2px solid #24578c;outline-offset:4px;border-radius:3px}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font:600 20px/1.2 Georgia,"Times New Roman",serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-size:14px}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--link);text-decoration:none}
+main{padding:58px 0 38px}
+section{padding:28px 0;border-top:1px solid var(--line)}
+#about{border-top:0;padding:0 0 34px}
+h1,h2,h3{margin:0;font-family:Georgia,"Times New Roman",serif;font-weight:500}
+h1{font-size:44px;line-height:1.15;letter-spacing:-1px}
+h2{font-size:28px;line-height:1.3;margin-bottom:14px}
+h3{font-size:20px;line-height:1.45}
+p{margin:0 0 10px}
+.subtitle{font-size:17px;color:var(--muted);margin:9px 0 17px}
+.intro{max-width:720px}
+.meta{font-size:14px;color:var(--muted)}
+.links{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;margin-top:12px;font-size:14px}
+.links a{text-decoration:none}.links a:hover{text-decoration:underline}
+.list{list-style:none;margin:0;padding:0}
+.entry{padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 26px;align-items:start}
+.entry+.entry{border-top:1px solid var(--line)}
+.entry p{margin-top:5px;max-width:680px;color:#4d545d}
+.entry h3 a{color:var(--ink);text-decoration:none}.entry h3 a:hover{color:var(--link);text-decoration:underline}
+.entry .links{margin-top:8px}
+.badge{font-size:13px;line-height:1.6;color:var(--muted);text-align:right;padding-top:4px;white-space:nowrap}
+.note-title{font-size:15px;color:var(--muted);margin-top:4px}
+footer{border-top:1px solid var(--line);padding:20px 0 30px;font-size:13px;color:var(--muted)}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.bar{align-items:flex-start;flex-direction:column;padding:16px 0;gap:10px}nav{gap:10px 16px;font-size:14px}main{padding:35px 0 24px}h1{font-size:36px}h2{font-size:25px}.entry{display:block}.badge{text-align:left;margin-top:4px}.subtitle{font-size:15px}.entry h3{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#about">Allen Huang</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#lecture-notes">Lecture Notes</a><a href="#notes">Resources</a><a href="#software">Software</a></nav></div></header>
+<main class="wrap">
+<section id="about" aria-labelledby="about-title">
+<h1 id="about-title">Allen Huang</h1>
+<p class="subtitle">Undergraduate student in Mathematics · Sun Yat-sen University</p>
+<p class="intro">I am a mathematics undergraduate at Sun Yat-sen University (SYSU). My interests include mathematical analysis, partial differential equations, spectral theory, and formalized mathematics.</p>
+<div class="links"><a href="https://math.sysu.edu.cn/">School of Mathematics</a><a href="https://github.com/xsoc1">GitHub</a></div>
+</section>
+<section id="research" aria-labelledby="research-title">
+<h2 id="research-title">Research</h2>
+<ul class="list">
+<li class="entry"><div><h3><a href="https://github.com/Zhongshan-Big-Jun/Sturm-Liouville-theory-research">Sturm–Liouville Theory</a></h3><p>Collaborative research on polynomial approximation in left-definite spaces and extremal problems for eigenvalue ratios of strings.</p><div class="links"><a href="https://github.com/Zhongshan-Big-Jun/Sturm-Liouville-theory-research">Repository</a><a href="https://github.com/Zhongshan-Big-Jun/Sturm-Liouville-theory-research/blob/main/README_EN.md">Research overview</a></div></div><span class="badge">Ongoing research</span></li>
+<li class="entry"><div><h3><a href="https://github.com/higher-category-formalization">Higher Category Formalization</a></h3><p>Contributions to a collaborative project formalizing higher category theory in Lean 4 and connecting synthetic and analytic approaches.</p><div class="links"><a href="https://github.com/higher-category-formalization">Project</a><a href="https://github.com/higher-category-formalization/lean-formalizations">Lean formalizations</a></div></div><span class="badge">Open-source contribution</span></li>
+<li class="entry"><div><h3><a href="https://github.com/leanprover-community/riemann-hypothesis">Riemann Hypothesis Formalization</a></h3><p>Contributions to mathematical proof organization, refactoring and verification in the community Riemann hypothesis formalization project.</p><div class="links"><a href="https://github.com/leanprover-community/riemann-hypothesis">Project</a><a href="https://github.com/leanprover-community/riemann-hypothesis/pull/16455">Selected contribution</a></div></div><span class="badge">Open-source contribution</span></li>
+</ul>
+</section>
+<section id="lecture-notes" aria-labelledby="lecture-title">
+<h2 id="lecture-title">Lecture Notes</h2>
+<ul class="list"><li class="entry"><div><h3><a href="https://github.com/xsoc1/sl-spectral-theory-lecture-notes/releases/latest/download/SL_Spectral_Theory_Lecture_Notes.pdf">Sturm–Liouville Spectral Theory and Left-Definite Spaces</a></h3><div lang="zh-CN" class="note-title">Sturm–Liouville 谱理论与左定空间</div><p>Lecture notes in Chinese on self-adjoint realizations, completeness of function systems, and polynomial approximation.</p><div class="links"><a href="https://github.com/xsoc1/sl-spectral-theory-lecture-notes/releases/latest/download/SL_Spectral_Theory_Lecture_Notes.pdf">Latest PDF</a><a href="https://github.com/xsoc1/sl-spectral-theory-lecture-notes">Source</a><a href="https://github.com/xsoc1/sl-spectral-theory-lecture-notes/releases">Versions</a><a href="https://xsoc1.github.io/math-notes/#course/SL谱理论/1">Online notes</a></div></div><span class="badge">Lecture notes · Chinese</span></li></ul>
+</section>
+<section id="notes" aria-labelledby="notes-title">
+<h2 id="notes-title">Resources</h2>
+<ul class="list">
+<li class="entry"><div><h3><a href="https://xsoc1.github.io/math-notes/">Mathematics Notes</a></h3><p>Chinese-language course notes and structured mathematical references in functional analysis, topology, probability, PDEs and other subjects.</p><div class="links"><a href="https://xsoc1.github.io/math-notes/">Website</a><a href="https://github.com/xsoc1/math-notes">Source</a></div></div></li>
+<li class="entry"><div><h3><a href="https://xsoc1.github.io/math-frontier-digest/">Mathematical Frontier Digest</a></h3><p>A searchable database of mathematical research developments, organized by problems, results and reports, with links to primary sources, corrections and verification updates.</p><div class="links"><a href="https://xsoc1.github.io/math-frontier-digest/">Website</a><a href="https://github.com/xsoc1/math-frontier-digest">Source</a></div></div></li>
+</ul>
+</section>
+<section id="software" aria-labelledby="software-title">
+<h2 id="software-title">Software</h2>
+<ul class="list">
+<li class="entry"><div><h3><a href="https://github.com/xsoc1/rigorous-open-math-research">MathDesk</a></h3><p>A desktop and command-line workspace for mathematical research records, proof review, and Lean verification workflows.</p><div class="links"><a href="https://github.com/xsoc1/rigorous-open-math-research">Repository</a></div></div></li>
+<li class="entry"><div><h3><a href="https://github.com/xsoc1/math-writing">math-writing</a></h3><p>Writing guidance and workflows for rigorous, readable mathematics in Chinese and English, including LaTeX and Obsidian.</p><div class="links"><a href="https://github.com/xsoc1/math-writing">Repository</a></div></div></li>
+<li class="entry"><div><h3><a href="https://github.com/xsoc1/obsidian-codex-sidebar">Obsidian Codex Sidebar</a></h3><p>An Obsidian plugin for AI-assisted reading, mathematical writing, and working with selected text.</p><div class="links"><a href="https://github.com/xsoc1/obsidian-codex-sidebar">Repository</a></div></div></li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap">Allen Huang · <a href="https://github.com/xsoc1">GitHub</a></div></footer>
+</body>
+</html>
